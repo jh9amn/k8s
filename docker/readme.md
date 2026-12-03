@@ -331,17 +331,8 @@ Kubernetes 🚀
 
 ---
 
-# ⭐ Features
+## Docker Architecture
 
-- 📘 Beginner to Advanced
-- 🧩 Well-structured chapters
-- 🖼️ Architecture diagrams
-- 💻 Practical command examples
-- 🛠️ Hands-on labs
-- ❓ Interview questions
-- 🚀 Production best practices
-- 📦 Kubernetes-ready concepts
-
----
+(Container vs VM) []
 
 ## ⭐ If this repository helped you, don't forget to give it a Star!
