@@ -35,3 +35,5 @@ Containers virtualize the **operating system** rather than the hardware. They si
 Think of a **VM** as building an entire separate house with its own plumbing and electrical grid for every single tenant. Think of an **apartment building (Docker)** as having individual apartments (containers) that all share the same main building foundation, water supply, and electrical grid (the host OS kernel), making construction much faster and resource-efficient.
 
 ![Container vs Virtual Machine](./images/1d.jpeg)
+![docker workflow](./images/2d.jpeg)
+![docker architecture](./images/3d.jpeg)
